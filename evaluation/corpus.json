@@ -1,0 +1,111 @@
+{
+  "error_groups": [
+    {
+      "expected_category": "subject_verb_agreement",
+      "sentences": [
+        "He go to work every day.", "She have two brothers.", "It look very expensive.",
+        "John play tennis on Sundays.", "My manager want the report today.",
+        "The dog chase the cat.", "This machine make a strange noise.",
+        "Anna live in London.", "The meeting start at nine.", "Our client need more time."
+      ]
+    },
+    {
+      "expected_category": "article_a_an",
+      "sentences": [
+        "I need a umbrella.", "She is an university student.", "He ate a apple.",
+        "We waited for a hour and a half.", "It was a unusual result.",
+        "She bought an European car.", "He is a honest person.",
+        "Please send me a update.", "I saw an one-eyed cat.", "This is a excellent idea."
+      ]
+    },
+    {
+      "expected_category": "capitalization",
+      "sentences": [
+        "i will call you tomorrow.", "we completed the project.", "please review the attachment.",
+        "my name is David.", "thank you for your support.", "this option is cheaper.",
+        "our office is closed today.", "she joined the team in May.",
+        "he already sent the invoice.", "it should arrive next week."
+      ]
+    },
+    {
+      "expected_category": "spelling",
+      "sentences": [
+        "I recieved your message.", "The adress is incorrect.", "This is definately useful.",
+        "Please seperate the files.", "We need accomodation in Hanoi.",
+        "The meeting occured yesterday.", "I cannot beleive the result.",
+        "The goverment announced a change.", "Please check the calender.",
+        "Her responsability is quality control."
+      ]
+    },
+    {
+      "expected_category": "verb_tense",
+      "sentences": [
+        "Yesterday I go to the office.", "She has finished it last week.",
+        "I am working here since 2020.", "When he arrived, we already leave.",
+        "I did not went there.", "She has wrote three emails.",
+        "They was waiting outside.", "We have seen him yesterday.",
+        "He is knowing the answer.", "I will called you tomorrow."
+      ]
+    },
+    {
+      "expected_category": "plural_and_countability",
+      "sentences": [
+        "I need more informations.", "She gave me two advice.", "We bought new furnitures.",
+        "There are five childs here.", "I saw three mouse in the room.",
+        "The two companys merged.", "These equipment are expensive.",
+        "Many person attended the event.", "He has several responsibility.",
+        "The criterias are unclear."
+      ]
+    },
+    {
+      "expected_category": "preposition",
+      "sentences": [
+        "I am interested on this role.", "She is responsible of marketing.",
+        "We discussed about the problem.", "He arrived to the office early.",
+        "It depends of the weather.", "Please reply me by Friday.",
+        "She is married with a doctor.", "I agree at your proposal.",
+        "They complained for the delay.", "He is good in mathematics."
+      ]
+    },
+    {
+      "expected_category": "punctuation_and_spacing",
+      "sentences": [
+        "This is important..", "Hello,how are you?", "Are you ready??",
+        "I bought apples,oranges and pears.", "The result however was positive.",
+        "Please wait !", "He said ,that he was busy.", "This works;but it is slow.",
+        "We finished the task.It took hours.", "The file is ready,, please review it."
+      ]
+    },
+    {
+      "expected_category": "pronoun_and_possessive",
+      "sentences": [
+        "Its a good idea.", "The company changed it's policy.", "Me and John completed it.",
+        "Her went to the meeting.", "This belongs to he.", "Everyone must bring theirselves lunch.",
+        "The manager spoke to John and I.", "Them are our new colleagues.",
+        "Who bag is this?", "Each employee have their own desk."
+      ]
+    },
+    {
+      "expected_category": "word_choice_and_repetition",
+      "sentences": [
+        "I returned back home.", "Please repeat it again.", "The reason is because we were late.",
+        "We discussed the the proposal.", "She is more taller than me.",
+        "This is the most easiest option.", "I did not do nothing.",
+        "He explained me the process.", "Can you borrow me a pen?", "The price effects our decision."
+      ]
+    }
+  ],
+  "correct_sentences": [
+    "He goes to work every day.", "She has two brothers.", "I need an umbrella.",
+    "She is a university student.", "We completed the project on time.",
+    "Please review the attached report.", "I received your message yesterday.",
+    "The address is correct.", "She finished the task last week.",
+    "I have worked here since 2020.", "We bought new furniture.",
+    "She gave me two pieces of advice.", "I am interested in this role.",
+    "She is responsible for marketing.", "This is important.", "Hello, how are you?",
+    "The company changed its policy.", "The manager spoke to John and me.",
+    "Please repeat it.", "She is taller than I am.", "Could you lend me a pen?",
+    "The price affects our decision.", "Our client needs more time.",
+    "The meeting starts at nine.", "Thank you for your support."
+  ]
+}
